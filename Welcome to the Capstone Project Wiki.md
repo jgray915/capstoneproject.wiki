@@ -1,0 +1,10 @@
+Mobile-supported js games:
+
+http://phoboslab.org/xtype/
+
+http://lunchbug.lostdecadegames.com
+
+
+Responsive web design:
+
+http://en.wikipedia.org/wiki/Responsive_web_design
