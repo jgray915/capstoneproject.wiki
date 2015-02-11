@@ -1,1 +1,0 @@
-[Project Proposal](https://drive.google.com/a/email.neit.edu/file/d/0B1QUWmPsxfcYZTRxM29FaW0yTTg/view?usp=sharing)
