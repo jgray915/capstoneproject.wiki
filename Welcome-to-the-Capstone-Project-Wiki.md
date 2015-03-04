@@ -25,3 +25,5 @@ http://www.jacob-gray.net/tetris
 Ajax Example
 
 http://stackoverflow.com/questions/5004233/jquery-ajax-post-example-with-php
+
+http://stackoverflow.com/questions/12597176/how-to-keep-session-alive-without-reloading-page
