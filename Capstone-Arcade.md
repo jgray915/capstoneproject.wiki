@@ -3,5 +3,6 @@
 [Tech Document](https://drive.google.com/a/email.neit.edu/file/d/0B1QUWmPsxfcYalo4UEhpNFFiMzQ/view?usp=sharing)   
 [Week 5 Status Report](https://drive.google.com/a/email.neit.edu/file/d/0B1QUWmPsxfcYVWUzWEhTYVlPQWc/view?usp=sharing)     
 [Week 6 Status Report] (https://drive.google.com/a/email.neit.edu/?usp=gmail#my-drive)    
-[Week 7 Status Report] (https://drive.google.com/a/email.neit.edu/?usp=gmail#my-drive)    
+[Week 7 Status Report] (https://drive.google.com/a/email.neit.edu/?usp=gmail#my-drive)        
+[Week 8 Status Report] (https://drive.google.com/a/email.neit.edu/?usp=gmail#my-drive)     
 [Database](https://drive.google.com/a/email.neit.edu/file/d/0B1QUWmPsxfcYclN5Q1JxWDhvVlk/view?usp=sharing)
